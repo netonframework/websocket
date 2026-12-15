@@ -25,9 +25,9 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
-            api("com.netonstream:io:0.4.1")
+            api("com.netonstream:io:0.5.0")
             // HTTP types and the HTTP/1 head parser for the handshake (SPEC §1).
-            api("com.netonstream:http:0.3.1")
+            api("com.netonstream:http:0.4.0")
         }
         commonTest.dependencies { implementation(kotlin("test")) }
     }
